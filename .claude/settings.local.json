@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "SlashCommand(/sp.constitution)",
+      "Bash(git fetch:*)",
+      "Bash(if [ -d \"specs\" ])",
+      "Bash(then ls -d specs/*-hello-world-cli)",
+      "Bash(else echo \"No specs directory exists\")",
+      "Bash(fi)",
+      "Bash(powershell.exe -ExecutionPolicy Bypass -File \".specify/scripts/powershell/create-new-feature.ps1\" -Number 1 -ShortName \"hello-world-cli\" -Json \"Create a specification for a simple CLI-based ''Hello World'' application written in Python\")",
+      "Bash(powershell.exe -ExecutionPolicy Bypass -File \".specify/scripts/powershell/create-new-feature.ps1\" -Number 1 -ShortName \"hello-world-cli\" -Json \"Create a simple CLI-based Hello World application\")",
+      "Bash(git config:*)",
+      "Bash(powershell.exe -ExecutionPolicy Bypass -File \".specify/scripts/powershell/setup-plan.ps1\" -Json)",
+      "Bash(ls:*)",
+      "Bash(powershell.exe -ExecutionPolicy Bypass -File \".specify/scripts/powershell/check-prerequisites.ps1\" -Json)",
+      "Bash(powershell.exe -ExecutionPolicy Bypass -File \".specify/scripts/powershell/check-prerequisites.ps1\" -Json -RequireTasks -IncludeTasks)",
+      "Bash(git rev-parse:*)",
+      "Bash(python main.py:*)",
+      "Bash(echo:*)",
+      "Bash(time python:*)",
+      "Bash(git --version)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
